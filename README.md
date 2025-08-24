@@ -1,7 +1,8 @@
-This python file contains python code that creates a new text file named input.txt and writes five lines of text in the text file.
+# File Read & Write Challenge
 
-Then the text is converted to upper case and the code also counts the number of words in the input.txt file. 
+This Python file asks the user for a filename, reads its contents, and handles errors if the file doesn’t exist or can’t be read.
 
-The results from these actions are then written in a output.txt file. 
+The script then converts the text to uppercase and counts the number of words in the file.  
+Both the uppercase text and the word count are written to a new file called `output.txt`.
 
-Lastly, the code indicates that the output file has been created successfully.
+A message is printed to indicate that the output file has been created.
